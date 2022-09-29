@@ -9,6 +9,10 @@ Maak zo nodig aantekeningen en bespreek het met iemand.✔<br>
 
 2. Schets een aantal ideeën (8) in LoFi. ✔<br>
 
+<img width="750" alt="Wireframes-modelleringstechnieken-workshop-sprint2-buurtcampusoost" src="https://user-images.githubusercontent.com/112861180/193035517-eb580784-e2a6-456a-8990-909127055f8c.jpeg">
+
+<img width="750" alt="Wireframes-modelleringstechnieken-workshop-sprint2-buurtcampusoost" src="https://user-images.githubusercontent.com/112861180/193035549-140a5a99-9181-42a7-ac43-10f82d03df2d.jpeg">
+
 3. Werk je beste idee(ën) uit in een HiFi-wireframe. Gebruik echte teksten, 
 illustraties, geef aan wat de knoppen zijn en maak annotaties.✔<br>
 
