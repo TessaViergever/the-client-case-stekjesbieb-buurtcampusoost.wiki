@@ -1,10 +1,10 @@
-(LEERTAAK: The Client) Deze opdracht is done als:
+_(LEERTAAK: The Client) Deze opdracht is done als:_
 
 _...Je hebt gewerkt volgens de verschillende fases van de development-lifecycle_<br>
 _...Je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)_<br>
 _...de website staat op Github en heeft een live url_<br>
 
-(DEELTAAK: The Cient - Briefing/Debriefing) Deze opdracht is done als:
+_(DEELTAAK: The Cient - Briefing/Debriefing) Deze opdracht is done als:_
 
 _...Er is een volledige debriefing geschreven voor de opdrachtgever_<br>
 _...De feedback van de opdrachtgever op de (eerste) debriefing is beschreven_<br>
