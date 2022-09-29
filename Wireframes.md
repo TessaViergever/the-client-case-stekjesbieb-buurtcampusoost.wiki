@@ -24,6 +24,10 @@ Hieronder zijn feedback:
 - tips van buurtbewoners ook leuk
 <br>
 Ik heb geprobeerd om mijn ontwerp hierop wat aan te passen. 
+<br>
+Dit is wat ik ervan heb gemaakt:
+
+![screenshot-figma-prototype-sprint2](https://user-images.githubusercontent.com/112861180/193034936-909e2609-bbfc-4816-947f-1c9c4a34c779.png)
 
 
 5. Maak van je wireframe een breakdown-schets. Wat voor HTML 
