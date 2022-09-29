@@ -35,5 +35,5 @@ elementen heb je nodig? Schrijf pseudo-code voor de CSS.✔<br>
 -> dit vind ik lastig
 
 6. Donderdag coderen, vrijdag code-review 
-- donderdag het eerste deel van de dag bezig geweest met hifi schets. Figma een beetje proberen onder de knie te krijgen. Enigszins gelukt
+- donderdag het eerste deel van de dag bezig geweest met hifi schets. Figma een beetje proberen onder de knie te krijgen. Enigszins gelukt zoals je hierboven kunt zien. (:
 - vervolgens task geforked, daar stonden allemaal bestanden in. Mijn medestudenten snapte niet wat er aan de hand was en docenten ook niet. Uiteindelijk repository verwijderd en opnieuw geforked. Dit keer wel leeg. Helaas was ik vergeten dat ik al een heel stuk van mijn Wiki in de andere repository gemaakt had, die is dus weg. Alles bij elkaar kost me veel tijd en ervaar ik als behoorlijk frustrerend. donderdagmiddag nu en nog niet eens begonnen met opzetje van code. 
