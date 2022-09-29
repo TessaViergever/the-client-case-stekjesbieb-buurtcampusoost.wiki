@@ -31,7 +31,7 @@ Dit is wat ik ervan heb gemaakt:
 
 
 5. Maak van je wireframe een breakdown-schets. Wat voor HTML 
-elementen heb je nodig? Schrijf pseudo-code voor de CSS.✔
+elementen heb je nodig? Schrijf pseudo-code voor de CSS.✔<br>
 -> dit vind ik lastig
 
 6. Donderdag coderen, vrijdag code-review 
