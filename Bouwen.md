@@ -4,6 +4,7 @@ Eerst tegelijk, na feedback van docent de verdeling anders proberen. Eerst HTML,
 
 - CSS
 
+6-10-22<br>
 Opzet HTML gedaan, liep vast op een aantal dingen (o.a. de carousel, responsive)
 Na zelf proberen docent gevraagd, feedback:
 - HTML ziet er netjes uit
@@ -11,7 +12,6 @@ Na zelf proberen docent gevraagd, feedback:
 - start met bouwen voor klein scherm, met media queries breakpoints + design aanpassen
 -> mediaqueries snap ik nog niet zo goed, wil ik meer over opzoeken/leren.
 
-6-10-22<br>
 Heb wel geprobeerd om een breakpoint te maken (achtergrond bij 400px rood) om te oefenen.
 <br>
 <br>
