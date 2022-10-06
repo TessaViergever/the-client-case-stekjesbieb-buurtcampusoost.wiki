@@ -11,6 +11,7 @@ Na zelf proberen docent gevraagd, feedback:
 - start met bouwen voor klein scherm, met media queries breakpoints + design aanpassen
 -> mediaqueries snap ik nog niet zo goed, wil ik meer over opzoeken/leren.
 
+6-10-22<br>
 Heb wel geprobeerd om een breakpoint te maken (achtergrond bij 400px rood) om te oefenen.
 <br>
 <br>
