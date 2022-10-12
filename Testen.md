@@ -8,4 +8,4 @@ Ik weet niet of dit onder testen valt maar de feedback van de opdrachtgever voel
 <br>
 Ook test ik zelf veel tussendoor. Bijvoorbeeld door gebruik te maken van de live server plug in in VSC of in inspector. Dit vind ik persoonlijk super leerzaam omdat ik op die manier gelijk zie wat het effect is van wat ik schrijf of aanpas. 
 
-Mijn oplossing voor de userstory is op dit moment (12-10-2022) nog niet af. Ik hoop hier in een volgende sprint mee verder te kunnen.
+Mijn oplossing voor de userstory is op dit moment (12-10-2022) nog niet af. Ik hoop hier in een volgende sprint mee verder te kunnen.💪🪴
