@@ -1,1 +1,3 @@
-Testen - bijvoorbeeld: Unit testing (TDD), System test, User test, device lab test, A\B testing.
+Testen is op verschillende momenten gebeurd. Bijvoorbeeld tijdens de code & design reviews waarbij klasgenoten issues hebben ingeschoten naar aanleiding van de W3C Markup Validation Service of dingen die ze zelf hebben opgemerkt in mijn code of ontwerp. Ik heb zelf ook naar de code van anderen gekeken. Beide kanten op vond ik leerzaam.
+
+Mijn oplossing voor de userstory is op dit moment (12-10-2022) nog niet af. Ik hoop hier in een volgende sprint mee verder te kunnen.
