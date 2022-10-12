@@ -1,5 +1,5 @@
-Integreren - bijvoorbeeld: publiceren, live zetten, uploaden naar de server, toevoegen in een bestaand systeem, ftp-en. 
+Ik heb een live url gemaakt op Github pages.
+Tussendoor heb ik steeds push/pull gedaan in Github desktop zodat de bestanden op desktop/server gelijk lopen.
+Verder kan ik eigenlijk weinig bedenken wat voor mij/dit project van toepassing was in deze fase van de development lifecycle.
 
 
-- url gemaakt in github
-- push/pull desktop/server gedaan
