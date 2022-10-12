@@ -6,15 +6,18 @@ _✔De briefing en debriefing is gedocumenteerd in de Readme van de leertaak_ ->
 
 **Opdracht: Briefing / Debriefing**
 
-1. Kies één van de opdrachten<br>
+_1. Kies één van de opdrachten_
+<br>
 Ik heb gekozen voor de userstory "als buurtbewoner van amsterdam oost wil ik informatie vinden over het verzorgen van planten zodat ik niet steeds nieuwe planten hoef te kopen en daarmee verspilling tegen ga".
 
-2. Maak een mindmap voor de debriefing, vul zoveel mogelijk 
-informatie in die je al weet of kan opzoeken.<br>
-3. Maak een lijst met vragen van de dingen die je nog niet weet, 
-neem dit mee naar de briefing van de opdrachtgever.<br>
-4. Tijdens en na de briefing met de opdrachtgever maak je de 
-mindmap af.<br>
+_2. Maak een mindmap voor de debriefing, vul zoveel mogelijk_
+_informatie in die je al weet of kan opzoeken._
+<br>
+_3. Maak een lijst met vragen van de dingen die je nog niet weet,_
+_neem dit mee naar de briefing van de opdrachtgever._
+<br>
+_4. Tijdens en na de briefing met de opdrachtgever maak je de_
+_mindmap af._<br>
 
 Zoals je hieronder ziet heb ik niet gekozen om met een mindmap te werken. Op onderstaande manier werken voelde voor mij prettiger. Ik heb op de website van Buurtcampus Oost gekeken om te inventariseren wat voor projecten ze momenteel aanbieden en hoe hun website eruit ziet etc. Op basis hiervan heb ik alvast wat in kunnen vullen. Ik heb voor mezelf aangegeven welke info ik nog miste en heb dit tijdens de briefing verder aangevuld en aantekeningen gemaakt. Daarna heb ik de papieren versie uitgewerkt in een word document. 
 
@@ -26,10 +29,10 @@ Zoals je hieronder ziet heb ik niet gekozen om met een mindmap te werken. Op ond
 
 
 
-5. Schrijf daarna de debriefing met alle informatie en stuur het op 
-naar de opdrachtgever.
-
-- Ons groepje (Jalal, Michelle, Merel en ik) heeft gezamelijk één debriefing opgestuurd. We hebben individueel wel een eigen debriefing gemaakt maar hebben daar vervolgens een complete versie van gemaakt zodat de opdrachtgever een debriefing per squad zou ontvangen.
+_5. Schrijf daarna de debriefing met alle informatie en stuur het op_
+_naar de opdrachtgever._
+<br>
+Ons groepje (Jalal, Michelle, Merel en ik) heeft gezamelijk één debriefing opgestuurd. We hebben individueel wel een eigen debriefing gemaakt maar hebben daar vervolgens een complete versie van gemaakt zodat de opdrachtgever een debriefing per squad zou ontvangen.
 <br>
 Dit is de debriefing die wij naar de opdrachtgever hebben gestuurd. 
 <br>
