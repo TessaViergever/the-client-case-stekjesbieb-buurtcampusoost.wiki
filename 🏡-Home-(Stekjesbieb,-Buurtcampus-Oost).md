@@ -6,12 +6,12 @@ _✔de website staat op Github en heeft een live url_<br>
 
 ## Inhoudsopgave
 
-  * [🔍Analyseren](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/Analyseren)
+  * [🔍Analyseren](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/%F0%9F%94%8D-Analyseren)
 <br> + [📄 (De)Briefing](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/%F0%9F%93%84(De)Briefing)
-  * [✏️Ontwerpen](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/Ontwerpen)
+  * [✏️Ontwerpen](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen)
 <br> + [🖼 Wireframes](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/%F0%9F%96%BC-Wireframes)
-  * [🔨Bouwen](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/Bouwen)
-  * [♾ Intergreren](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/Integreren)
-  * [🩺Testen](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/Testen)
+  * [🔨Bouwen](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/%F0%9F%94%A8-Bouwen)
+  * [♾ Intergreren](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/%E2%99%BEIntegreren)
+  * [🩺Testen](https://github.com/TessaViergever/the-client-case-stekjesbieb-buurtcampusoost/wiki/%F0%9F%A9%BATesten)
 
 
